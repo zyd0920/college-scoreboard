@@ -2,6 +2,8 @@
 
 面向线下理论知识竞赛的 8 学院累加计分网页，使用 **Streamlit** 构建。
 
+**公网地址：** <https://college-scoreboard-2026.streamlit.app/>
+
 - 8 个学院（资源与环境、公共管理、动物科学技术学院/动物医学院、文法、园艺林学、生命科学、经济管理、化学）
 - 可先设置每个学院的初始分
 - 每次输入一个数字即可累加，支持负数扣分
@@ -30,20 +32,18 @@ python -m streamlit run app.py
 
 ## 公网部署（GitHub + Streamlit Community Cloud）
 
-1. 代码已推送到 GitHub 仓库：<https://github.com/zyd0920/college-scoreboard>
-2. 打开下面的 Streamlit Cloud 部署页（已预填仓库和入口文件）：
+- GitHub 仓库：<https://github.com/zyd0920/college-scoreboard>
+- Streamlit 公网应用：<https://college-scoreboard-2026.streamlit.app/>
+- 分支：`main`
+- 入口文件：`app.py`
 
-   <https://share.streamlit.io/deploy?repository=zyd0920/college-scoreboard&branch=main&mainModule=app.py>
+之后每次修改 GitHub 仓库并推送，Streamlit Cloud 会自动重新部署。
 
-3. 使用 GitHub 账号登录并授权 Streamlit
-4. 确认：
-   - Repository：`zyd0920/college-scoreboard`
-   - Branch：`main`
-   - Main file path：`app.py`
-   - App URL：可自定义，例如 `college-scoreboard-2026`
-5. 点击 **Deploy**，等待构建完成即可获得公网地址（通常是 `https://你的应用名.streamlit.app`）。
+如需从头重新创建应用，可打开：
 
-之后每次修改 GitHub 仓库，Streamlit Cloud 会自动重新部署。
+<https://share.streamlit.io/deploy?repository=zyd0920/college-scoreboard&branch=main&mainModule=app.py>
+
+使用 GitHub 账号登录并授权 Streamlit，确认仓库、分支和入口文件后点击 **Deploy** 即可。
 
 ## 可选：访问密码
 
