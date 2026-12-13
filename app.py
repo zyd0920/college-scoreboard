@@ -614,7 +614,10 @@ st.markdown(
 )
 
 # 初始分设置 ---------------------------------------------------------------
-with st.expander("① 设置各学院初始分（默认 0）", expanded=False):
+initial_setup_pending = (
+    not state["events"] and all(as_int(value) == 0 for value in state["base"].values())
+)
+with st.expander("① 设置各学院初始分（默认 0）", expanded=initial_setup_pending):
     st.caption("设置后点击“保存初始分”。修改初始分不会清除已经录入的加减分。")
     base_revision = as_int(state.get("base_revision", 0))
     with st.form(f"base_form_{base_revision}"):

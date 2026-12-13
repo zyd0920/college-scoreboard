@@ -30,15 +30,18 @@ python -m streamlit run app.py
 
 ## 公网部署（GitHub + Streamlit Community Cloud）
 
-1. 代码已推送到 GitHub 仓库：`zyd0920/college-scoreboard`
-2. 打开 <https://share.streamlit.io/>
-3. 使用 GitHub 账号登录，点击 **Create app**
-4. 选择：
+1. 代码已推送到 GitHub 仓库：<https://github.com/zyd0920/college-scoreboard>
+2. 打开下面的 Streamlit Cloud 部署页（已预填仓库和入口文件）：
+
+   <https://share.streamlit.io/deploy?repository=zyd0920/college-scoreboard&branch=main&mainModule=app.py>
+
+3. 使用 GitHub 账号登录并授权 Streamlit
+4. 确认：
    - Repository：`zyd0920/college-scoreboard`
    - Branch：`main`
    - Main file path：`app.py`
    - App URL：可自定义，例如 `college-scoreboard-2026`
-5. 点击 **Deploy**，等待构建完成即可获得公网地址。
+5. 点击 **Deploy**，等待构建完成即可获得公网地址（通常是 `https://你的应用名.streamlit.app`）。
 
 之后每次修改 GitHub 仓库，Streamlit Cloud 会自动重新部署。
 
